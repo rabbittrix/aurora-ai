@@ -1,0 +1,19 @@
+# FastAPI and web framework dependencies
+fastapi
+uvicorn[standard]
+
+# Database dependencies
+sqlalchemy
+
+# Configuration and settings
+pydantic
+pydantic-settings
+
+# HTTP client for Ollama communication
+aiohttp
+
+# CORS middleware
+python-multipart
+
+# Logging and utilities
+python-dotenv
